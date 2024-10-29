@@ -1,7 +1,7 @@
-## Modelo de la aplicación
+## App Data Model
 
-El modelo de datos de la app se puede encontrar en "poner enlace al fichero de modelo de la app"
+The main data model of the app will be located in: 
 
-## Glosario de la app
+## Glossary 
 
-- **question** - Es una pregunta tipo test que consta de 4 respuestas posibles
+- **question** - Multiple choice question with 4 possible answers
