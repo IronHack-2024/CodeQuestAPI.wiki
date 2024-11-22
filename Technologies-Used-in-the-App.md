@@ -46,7 +46,7 @@ These dependencies are primarily used for the backend logic and functionality of
 * Category: Utilities
 * Explanation: Utility for handling and transforming file and directory paths in Node.js.
 
-Frontend/Client-Side Dependencies
+# Frontend/Client-Side Dependencies
 These dependencies are typically used for rendering views, API documentation, or handling CORS.
 
 **1. ejs (^3.1.10)**
@@ -56,26 +56,26 @@ These dependencies are typically used for rendering views, API documentation, or
 
 **2. swagger-ui-express (^5.0.1)**
 
-Category: API Documentation
-Explanation: Middleware to serve the Swagger UI, providing an interactive documentation interface for your API.
+* Category: API Documentation
+* Explanation: Middleware to serve the Swagger UI, providing an interactive documentation interface for your API.
 
 # Utilities and Tools
 These dependencies provide utility functions or enhance development workflows.
 
 **1. cors (^2.8.5)**
 
-Category: Middleware
-Explanation: Middleware to enable Cross-Origin Resource Sharing (CORS) and allow API access from different domains.
+* Category: Middleware
+* Explanation: Middleware to enable Cross-Origin Resource Sharing (CORS) and allow API access from different domains.
 
 **2. swagger-jsdoc (^6.2.8)**
 
-Category: API Documentation
-Explanation: Generates OpenAPI (Swagger) documentation from JSDoc comments in your code.
+* Category: API Documentation
+* Explanation: Generates OpenAPI (Swagger) documentation from JSDoc comments in your code.
 
 **3. xlsx (^0.18.5)**
 
-Category: File Processing
-Explanation: Reads, writes, and manipulates Excel (XLSX) files, useful for importing/exporting spreadsheet data.
+* Category: File Processing
+* Explanation: Reads, writes, and manipulates Excel (XLSX) files, useful for importing/exporting spreadsheet data.
 
 # Security
 These dependencies are aimed at enhancing the security of your app.
