@@ -82,39 +82,39 @@ These dependencies are aimed at enhancing the security of your app.
 
 **1. express-rate-limit (^7.4.1)**
 
-Category: Security
-Explanation: Middleware to limit the number of requests from a client, preventing abuse and DoS attacks.
+* Category: Security
+* Explanation: Middleware to limit the number of requests from a client, preventing abuse and DoS attacks.
 
 **2. helmet (^8.0.0)**
 
-Category: Security
-Explanation: Enhances security by setting various HTTP headers to protect the app from common vulnerabilities.
+* Category: Security
+* Explanation: Enhances security by setting various HTTP headers to protect the app from common vulnerabilities.
 
 # External Services Integration
 These dependencies are used to integrate with external services or APIs.
 
 **1. @mailchimp/mailchimp_marketing (^3.0.80)**
 
-Category: Email Marketing
-Explanation: Integrates Mailchimp API to manage email campaigns, subscribers, and marketing automations.
+* Category: Email Marketing
+* Explanation: Integrates Mailchimp API to manage email campaigns, subscribers, and marketing automations.
 
 **2. @google/generative-ai (^0.21.0)**
 
-Category: AI Integration
-Explanation: Connects to Google’s generative AI APIs for services like text generation or image creation.
+* Category: AI Integration
+* Explanation: Connects to Google’s generative AI APIs for services like text generation or image creation.
 
 # Development Tools
 These dependencies are often used during the development phase for convenience or to enhance the developer experience.
 
 **1. dotenv (^16.4.5)**
 
-Category: Configuration Management
-Explanation: Loads environment variables from a .env file for configuration management during development.
+* Category: Configuration Management
+* Explanation: Loads environment variables from a .env file for configuration management during development.
 
 **2. swagger-jsdoc (^6.2.8)**
 
-Category: API Documentation
-Explanation: Automatically generates OpenAPI documentation from JSDoc comments in your code.
+* Category: API Documentation
+* Explanation: Automatically generates OpenAPI documentation from JSDoc comments in your code.
 
 
 
