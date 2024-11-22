@@ -3,8 +3,8 @@ These dependencies are primarily used for the backend logic and functionality of
 
 **1. @mailchimp/mailchimp_marketing (^3.0.80)**
 
-Category: Email Marketing
-Explanation: Integrates Mailchimp API for email marketing and campaign automation.
+* Category: Email Marketing
+* Explanation: Integrates Mailchimp API for email marketing and campaign automation.
 
 **2. body-parser (^1.20.3)**
 
