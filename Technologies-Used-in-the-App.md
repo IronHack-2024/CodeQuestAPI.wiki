@@ -1,7 +1,7 @@
 # Backend Dependencies
 These dependencies are primarily used for the backend logic and functionality of the application.
 
-**1. @mailchimp/mailchimp_marketing (^3.0.80)**
+**1. mailchimp/mailchimp_marketing (^3.0.80)**
 
 * Category: Email Marketing
 * Explanation: Integrates Mailchimp API for email marketing and campaign automation.
@@ -93,12 +93,12 @@ These dependencies are aimed at enhancing the security of your app.
 # External Services Integration
 These dependencies are used to integrate with external services or APIs.
 
-**1. @mailchimp/mailchimp_marketing (^3.0.80)**
+**1. mailchimp/mailchimp_marketing (^3.0.80)**
 
 * Category: Email Marketing
 * Explanation: Integrates Mailchimp API to manage email campaigns, subscribers, and marketing automations.
 
-**2. @google/generative-ai (^0.21.0)**
+**2. google/generative-ai (^0.21.0)**
 
 * Category: AI Integration
 * Explanation: Connects to Google’s generative AI APIs for services like text generation or image creation.
