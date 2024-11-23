@@ -1,4 +1,4 @@
-### The `CodeQuestAPI` project follows a typical `MVC` (Model-View-Controller) pattern to ensure the separation of concerns, making the project modular, easier to maintain, and scalable. Below is a detailed breakdown of the structure:
+The `CodeQuestAPI` project follows a typical `MVC` (Model-View-Controller) pattern to ensure the separation of concerns, making the project modular, easier to maintain, and scalable. Below is a detailed breakdown of the structure:
 
 - config/:
    - swagger.config.js: Configuration for Swagger documentation to generate API definitions.
