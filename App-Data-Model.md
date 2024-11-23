@@ -1,4 +1,4 @@
-## The main data model of the application includes the following elements:
+**The main data model of the application includes the following elements:**
 
 - **Questions**: The main collection in the database that stores questions for developers. Each question contains the following fields:
 
