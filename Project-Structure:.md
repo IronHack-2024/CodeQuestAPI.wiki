@@ -50,4 +50,4 @@
 
 - package.json: Contains metadata about the project and lists its dependencies and scripts.
 
-- server.js: The entry point of the application, setting up the Express server, middleware, rate limiting, and loading all the required routes.
+- app.js: The entry point of the application, setting up the Express server, middleware, rate limiting, and loading all the required routes.
