@@ -26,7 +26,7 @@
 
 - **EJS** (Embedded JavaScript Templates): A templating language that allows embedding JavaScript into HTML to generate dynamic content on the server side.
 
-- **MVC** (Model-View-Controller): A design pattern used in software development to separate the application's concerns into three interconnected - - - - - **components**: Model (data), View (user interface), and Controller (business logic).
+ - **MVC** (Model-View-Controller): A design pattern used in software development to separate the application's concerns into three interconnected components: Model (data), View (user interface), and Controller (business logic).
 
 - **Rate Limiter**: A middleware that helps control the number of requests an IP address can make to the server in a given time period, reducing the risk of abuse.
 
