@@ -1,9 +1,15 @@
-- **Helmet**: Middleware to enhance the security of HTTP headers by configuring Content Security Policy (CSP), preventing clickjacking, and mitigating other vulnerabilities.
+- **Input Data Validation**: All incoming data is validated to prevent SQL/NoSQL injections, Cross-Site Scripting (XSS), and ensure data integrity. This is implemented using server-side validation checks in conjunction with frontend validation.
 
-- **Express-Rate-Limit**: Middleware for limiting repeated requests to public APIs, providing a defense against brute-force and DDoS attacks.
+- **Rate Limiting**: Rate limiting is implemented using the express-rate-limit package to limit the number of requests a user can make within a specific time frame, reducing the risk of brute-force attacks and ensuring the server is not overwhelmed by excessive traffic.
 
-- **Input Data Validation**: All input data is validated on both client and server sides to prevent injection attacks and ensure data integrity.
+- **Helmet**: The helmet package is used to secure the application by setting various HTTP headers, such as Content Security Policy (CSP), which prevents unauthorized scripts from running in the context of the page, protecting against Cross-Site Scripting (XSS) attacks, and other web vulnerabilities.
 
-- **Cross-Origin Resource Sharing (CORS)**: Controlled access is allowed only from authorized origins, reducing the attack surface by preventing unauthorized third-party domains from interacting with the API.
+- **Cross-Origin Resource Sharing (CORS)**: The application is configured to use the cors middleware, which allows only trusted origins to access the API. This helps prevent Cross-Origin Request Forgery (CSRF) and restricts unauthorized domains from making requests to the server.
 
-- **Environment Variables**: Sensitive information like API keys, passwords, and database URIs are stored in environment variables, which are not included in the source code to avoid leaks.
+- **HTTPS Enforcement**: The server is configured to enforce HTTPS, ensuring that all data exchanged between clients and the server is encrypted and protected from eavesdropping or tampering by third parties.
+
+- **Environment Variables**: Sensitive data, such as database URIs, API keys, and email service credentials, are stored in environment variables (.env file). This prevents sensitive information from being hard-coded in the source code and ensures security during deployment.
+
+- **Error Handling**: Comprehensive error handling is implemented to avoid leaking sensitive information through stack traces. Specific error messages are displayed to users, while detailed error logs are stored on the server for further analysis.
+
+- **Data Sanitization**: User inputs are sanitized to remove potentially harmful characters, ensuring that only valid data is stored in the database.
