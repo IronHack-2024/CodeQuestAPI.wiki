@@ -22,7 +22,7 @@
 
 - **Mailchimp**: A marketing automation platform and email marketing service used to manage mailing lists, send newsletters, and track campaign results.
 
-- **Cron**: A job scheduler that allows developers to run tasks at specified intervals, such as sending automated weekly emails.
+- **Cron**: A task scheduler used to run periodic jobs, such as sending automated emails.
 
 - **EJS** (Embedded JavaScript Templates): A templating language that allows embedding JavaScript into HTML to generate dynamic content on the server side.
 
